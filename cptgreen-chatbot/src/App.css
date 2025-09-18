@@ -1,0 +1,203 @@
+/* Default styles for the chatbot */
+.chatbot-container {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100vh !important;
+  width: 100% !important;
+  background-color: #171717 !important;
+  align-items: center !important;
+  font-size: 18px !important;
+  border-radius: 20px !important;
+  overflow-y: auto !important;
+  margin: auto;
+}
+
+.messages-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100% !important;
+  padding: 20px;
+  background-color: #171717;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.typing-indicator {
+  font-style: italic;
+  font-weight: bold;
+  font-size: large;
+  color: #ededed;
+  display: flex;
+  margin-top: 10px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px !important;
+}
+
+.dots {
+  display: inline-block;
+}
+
+.dot {
+  animation: dot-blink 1.5s infinite;
+  color: rgb(255, 255, 255);
+}
+
+.dot:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 1s;
+}
+
+@keyframes dot-blink {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+.bot-bubble {
+  color: #ededed;
+}
+
+.bot-bubble .sender {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+  color: #ededed;
+}
+
+.user-bubble {
+  color: #ededed;
+  background: #303030;
+}
+
+.user-bubble p {
+  margin: 0;
+}
+
+.bot-bubble,
+.user-bubble {
+  padding: 10px;
+  border-radius: 18px;
+  max-width: 60%;
+  display: inline-block;
+  margin-bottom: 10px;
+  position: relative;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  max-width: 800px;
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0) !important;
+  z-index: 10;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: end;
+  width: 100%;
+  background: #303030;
+  border-radius: 20px;
+  padding: 10px 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.message-input {
+  flex: 1;
+  align-content: flex-start !important;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 16px;
+  color: #ECECEC !important;
+  min-height: 40px !important;
+  max-height: 150px !important;
+  overflow-y: auto;
+  width: 100%;
+  min-height: 40px;
+  resize: none;
+  padding: 8px;
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0) !important;
+}
+
+.input-wrapper:focus-within {
+  border-color: #c4ef17;
+}
+
+.message-input::placeholder {
+  color: #8B8B8B;
+  font-style: italic;
+}
+
+.icon-btn {
+  background-color: rgba(0, 0, 0, 0) !important;
+  border: none;
+  cursor: pointer;
+  color: #FFFFFF !important;
+  font-size: 18px;
+  padding: 8px;
+}
+
+.icon-btn:hover {
+  color: #fff !important;
+}
+
+.send-btn {
+  font-size: 20px;
+  margin-left: 5px;
+}
+
+.send-btn:disabled {
+  color: #777 !important;
+  cursor: not-allowed;
+}
+
+.clear-btn:disabled {
+  color: #777 !important;
+  cursor: not-allowed;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background-color: #303030;
+  width: 50% !important;
+  gap: 8px;
+  padding: 10px;
+  margin-bottom: 20px !important;
+  border-radius: 20px !important;
+}
+
+.button-row {
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 10px !important;
+}
